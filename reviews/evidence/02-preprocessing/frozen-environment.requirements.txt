@@ -14,7 +14,7 @@ jaraco.functools==4.0.1
 jaraco.text==3.12.1
 joblib==1.4.2
 kiwisolver==1.4.7
-lightgbm==4.6.0
+lightgbm==4.7.0
 llvmlite==0.43.0
 matplotlib==3.9.4
 more-itertools==10.3.0
